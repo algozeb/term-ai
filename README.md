@@ -1,32 +1,55 @@
-# Term-AI: Autonomous Terminal Assistant 🤖⚡
 
-Term-AI is a lightweight, cross-platform command-line assistant built with Python and powered by the Gemini API. It translates plain-English natural language requests into precise terminal commands, provides situational awareness of your host environment, and enforces strict human-in-the-loop safety checks before executing anything on your machine.
+# 🤖 Term-AI
 
----
+### Your terminal, powered by AI.
 
-## ✨ Key Features
+Term-AI is a Python-based command-line assistant that converts natural-language instructions into terminal commands using Google's Gemini API.
 
-- **Situational Awareness**: Automatically captures your OS version, active shell, current working directory, and a snapshot of local files to provide relevant context to the model.
-- **Structured JSON Enforcement**: Uses Gemini's native JSON mode to guarantee predictable parsing of commands, explanations, and risk flags.
-- **Rich Terminal UI**: Utilizes the `rich` library to render sleek, color-coded proposal panels (Green for safe actions, Red for destructive warnings) and structured tables.
-- **Human-in-the-Loop Safety**: Enforces user confirmation (`Confirm.ask` defaulting to `False`) to mitigate risks associated with `shell=True` execution.
-- **Autonomous Resilience**: Built-in retry-with-backoff logic to handle transient server-side `503 Service Unavailable` API errors gracefully.
-- **Audit Trail & History**: Automatically logs every executed command locally into a `command_history.jsonl` audit file, viewable via the `--history` flag.
+## ✨ Features
 
----
+- Natural-language command generation
+- Context-aware assistance
+- Gemini API integration
+- Structured AI responses
+- User-controlled command execution
+- Command history
+- Error handling
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies Used
 
-- **Language**: Python 3.12+
-- **API Client**: `requests` (communicating with `gemini-3.8-flash`)
-- **Terminal UI**: `rich`
-- **Execution & System Context**: Built-in `subprocess`, `platform`, and `os` libraries.
+- Python
+- Google Gemini API
+- Rich
+- JSON
+- Subprocess
 
----
+## ⚙️ How It Works
 
-## 🚀 Installation & Setup
+1. User enters a request in natural language.
+2. The application collects relevant context.
+3. Gemini processes the request.
+4. A terminal command is generated.
+5. The user reviews the proposed command.
+6. The command is executed only after confirmation.
 
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/algozeb/term-ai.git](https://github.com/algozeb/term-ai.git)
-   cd term-ai
+## 📸 Demo
+
+Demo screenshots and GIF will be added here.
+
+## 🚀 Future Improvements
+
+- Better command validation
+- Improved security
+- Cross-platform compatibility
+- More automated tests
+- Enhanced contextual assistance
+
+## 👩‍💻 Author
+
+Hritrisha
+
+[GitHub Profile](https://github.com/algozeb)
+
+## 📄 License
+
+See the LICENSE file.
